@@ -1,0 +1,17 @@
+ATUALIZAÇÃO DO PROJETO — 01/12/2026
+
+Arquivos alinhados ao dump sistema_etec.sql recebido:
+- banco.sql: estrutura das sete tabelas, índices, chaves estrangeiras, 19 setores e as três contas presentes no dump.
+- instalar.php: esquema novo e ajuste da coluna/índice de login.
+- migrar_cadastro.php e atualizar_banco.bat: migração de bases antigas sem apagar solicitações e usuários.
+- cadastro.php, solicitacoes.php e solicitacoes_api.php: limite de e-mail/login atualizado para 190 caracteres.
+- conta_admin.sql: restauração das duas contas administrativas do dump.
+- criar_usuario.php: criação alinhada às colunas atuais de usuarios.
+
+IMPORTANTE
+1. Em um banco existente, faça backup no phpMyAdmin antes de migrar.
+2. Execute atualizar_banco.bat com Apache/MySQL do XAMPP ligados.
+3. banco.sql é um snapshot para uma base nova/vazia; não o importe por cima do banco em uso.
+4. A migração interrompe a atualização se encontrar logins duplicados entre perfis, para evitar misturar contas.
+
+As senhas permanecem armazenadas como hashes; nenhuma senha em texto puro foi adicionada.

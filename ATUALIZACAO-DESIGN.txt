@@ -1,0 +1,15 @@
+AGROSOLICITA — ATUALIZAÇÃO VISUAL
+
+Nesta versão foram aprimorados os estilos de:
+- Tela de login e seleção de perfil;
+- Tela de cadastro de funcionários e administradores;
+- Painel interno, menu lateral e barra superior;
+- Cartões da visão geral, formulários e etapas de solicitação;
+- Tabelas, controles administrativos, catálogo e dúvidas frequentes;
+- Layout responsivo para telas menores.
+
+Os arquivos de programação e a estrutura do banco foram preservados.
+Para visualizar a nova identidade visual, abra o sistema normalmente pelo XAMPP.
+
+
+Atualização visual do painel interno (dezembro/2026): o arquivo solicitacoes.css recebeu uma camada de acabamento para aproximar menu, barra superior, formulários, cartões e tabelas da paleta verde floresta/esmeralda da tela de login. A versão do CSS foi atualizada em solicitacoes.php para evitar cache do navegador. Não foram alteradas regras PHP, JavaScript nem estrutura do banco de dados.

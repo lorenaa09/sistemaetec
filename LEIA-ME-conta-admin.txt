@@ -1,0 +1,11 @@
+COMO RESTAURAR AS CONTAS ADMINISTRATIVAS DO DUMP
+
+1. Faça backup do banco sistema_etec.
+2. Ligue o MySQL no XAMPP.
+3. Execute atualizar_banco.bat para alinhar a estrutura.
+4. Execute instalar_conta_admin.bat se precisar restaurar as duas contas
+   administrativas registradas no arquivo conta_admin.sql.
+
+O arquivo restaura os hashes de senha existentes no dump; ele não revela nem
+redefine as senhas em texto puro. As contas usam as senhas que já tinham no
+banco de origem. O procedimento não apaga solicitações ou outros usuários.

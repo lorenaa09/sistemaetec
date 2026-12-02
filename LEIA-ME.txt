@@ -1,0 +1,26 @@
+SISTEMA ETEC - AGROSOLICITA
+
+INSTALAÇÃO NOVA
+1. Extraia a pasta sistema-etec em C:\xampp\htdocs.
+2. Inicie Apache e MySQL no XAMPP.
+3. Abra http://localhost/sistema-etec/ no navegador.
+4. O assistente prepara o banco sistema_etec e as tabelas.
+
+ATUALIZAÇÃO DE UM BANCO EXISTENTE
+1. Faça um backup do banco sistema_etec pelo phpMyAdmin.
+2. Copie a pasta atualizada para C:\xampp\htdocs.
+3. Com Apache e MySQL ligados, execute atualizar_banco.bat.
+4. A migração preserva usuários e solicitações e alinha o login ao esquema atual.
+
+BANCO DE DADOS
+- banco.sql contém a estrutura atual e o snapshot dos 19 setores e das 3 contas do dump enviado.
+- O esquema usa login VARCHAR(190) com unicidade global, como no dump atual.
+- As senhas são guardadas somente como hashes.
+- banco.sql é indicado para criar/restaurar uma base nova. Em uma base já em uso, faça backup e execute atualizar_banco.bat; não importe o snapshot por cima dos dados atuais.
+
+Primeiro acesso automático (somente se não houver nenhum administrador):
+Login: admin@etec.local
+Senha: Etec@2026
+Troque a senha padrão após o primeiro acesso.
+
+Requisitos: XAMPP com PHP, MySQL/MariaDB e extensão pdo_mysql habilitada.

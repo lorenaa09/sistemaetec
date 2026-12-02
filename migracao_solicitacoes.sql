@@ -1,0 +1,15 @@
+-- MIGRAÇÃO ATUALIZADA DO SISTEMA ETEC
+--
+-- O dump mais recente já contém as colunas tipo/finalidade, status_aprovacao,
+-- os sete conjuntos de tabelas e o índice uq_usuarios_login (login).
+--
+-- Para atualizar um banco antigo, faça primeiro um backup no phpMyAdmin e
+-- execute atualizar_banco.bat. Esse arquivo chama migrar_cadastro.php, que:
+--   * adiciona colunas ausentes sem apagar solicitações ou usuários;
+--   * amplia login e email para VARCHAR(190);
+--   * troca os índices antigos compostos pelo índice único uq_usuarios_login;
+--   * confere e cadastra os 19 setores.
+--
+-- Não execute ALTER TABLEs antigos manualmente sobre o dump atual: as colunas
+-- já existem e comandos repetidos causariam erro.
+USE sistema_etec;
